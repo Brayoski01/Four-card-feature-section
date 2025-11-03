@@ -1,0 +1,167 @@
+body{
+    font-family: "Poppins";
+}
+.container{
+    margin: 0 auto;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title{
+    margin-bottom: 30px;
+}
+
+.title h2{
+    font-size: 28px;
+    text-align: center;
+    color: hsl(234, 12%, 34%);
+}
+
+.bold{
+    font-weight: 200;
+}
+
+.title p{
+    font-size: 19px;
+    text-align: center;
+    color: hsl(212, 6%, 44%);
+}
+
+.card1{
+    padding-left: 10px;
+    width: 300px;
+    margin-bottom: 30px;
+    border-top: 5px solid hsl(180, 62%, 55%);
+    border-radius: 7px;
+    box-shadow: 5px 5px 10px  rgba(0, 0, 0, 0.4);
+    padding-bottom: 30px;
+}
+
+.card1 h2{
+    color: hsl(234, 12%, 34%);
+}
+
+.card1 p{
+    font-size: 17px;
+    color: hsl(212, 6%, 44%);
+}
+
+.card1 img{
+    margin-left: 200px;
+}
+
+.card2{
+    width: 300px;
+    padding-left: 10px;
+    margin-bottom: 30px;
+    border-top: 5px solid hsl(0, 78%, 62%);
+    border-radius: 7px;
+    box-shadow: 5px 5px 10px  rgba(0, 0, 0, 0.4);
+    padding-bottom: 30px;
+}
+
+.card2 h2{
+    color: hsl(234, 12%, 34%);
+}
+.card2 p{
+    color: hsl(212, 6%, 44%);
+}
+
+.card2 img{
+    margin-left: 200px;
+}
+
+.card3{
+    width: 300px;
+    padding-left: 10px;
+    margin-bottom: 30px;
+    border-top: 5px solid hsl(34, 97%, 64%);
+    border-radius: 7px;
+    box-shadow: 5px 5px 10px  rgba(0, 0, 0, 0.4);
+    padding-bottom: 30px;
+}
+
+.card3 h2{
+    color: hsl(234, 12%, 34%);
+}
+
+.card3 p{
+    color: hsl(212, 6%, 44%);
+}
+
+.card3 img{
+    margin-left: 200px;
+}
+
+.card4{
+    width: 300px;
+    padding-left: 10px;
+    border-top: 5px solid hsl(212, 86%, 64%);
+    border-radius: 7px;
+    box-shadow: 5px 5px 10px  rgba(0, 0, 0, 0.4);
+    padding-bottom: 30px;
+}
+
+.card4 h2{
+    color: hsl(234, 12%, 34%);
+}
+
+.card4 p{
+    color: hsl(212, 6%, 44%);
+}
+
+
+.card4 img{
+    margin-left: 200px;
+}
+
+@media(min-width: 800px){
+    .container{
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(4, 1fr);
+    }
+
+    .title{
+        grid-column: 2 / 3;
+        margin-top: 20px;
+    }
+
+    .title p{
+        font-size: 16px;
+    }
+
+    .card1{
+        width: 350px;
+        grid-column: 1 / 2;
+        grid-row: 3 / 4;
+        margin-left: 100px;
+        margin-top: -170px;
+
+    }
+
+    .card2{
+        width: 350px;
+        grid-column: 2 / 3;
+        margin-left: 40px;
+        padding-bottom: 50px;
+    }
+
+    .card3{
+        grid-column: 2/ 3;
+        margin-left: 40px;
+        width: 350px;
+    }
+
+    .card4{
+        grid-column: 3 / 4;
+        grid-row: 3 / 4;
+        margin-top: -180px;
+        width: 350px;
+    }
+}
+
+
